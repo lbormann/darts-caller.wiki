@@ -23,14 +23,14 @@ It is advantageous for the folder to adhere to the naming convention. For exampl
 ***EVERY SOUND-FILE NEEDS TO BE .mp3 or .wav***
 
 
-**LOBBY**
+### LOBBY
 
 - {playername}
 - average
 - 0-180
 - left
 
-**MAIN:**
+### MAIN:
 
 - hi
 - {playername} (-CCP > 0)
@@ -49,11 +49,11 @@ It is advantageous for the folder to adhere to the naming convention. For exampl
 - you_require (-PCC > 0)
 - yr_2-yr_170 (-PCC > 0) [fallback for 'you_require']
 
-**SINGLE-DART-SCORE (Argument -E = 1):**
+### SINGLE-DART-SCORE (Argument -E = 1):
 
 - 0-60
 
-**SINGLE-DART-NAME (Argument -E = 2):**
+### SINGLE-DART-NAME (Argument -E = 2):
 
 - bull
 - bullseye
@@ -66,7 +66,7 @@ It is advantageous for the folder to adhere to the naming convention. For exampl
 - outside
 - m1-m20 [overrides: outside]
 
-**SINGLE-DART-EFFECT (Argument -E = 3):**
+### SINGLE-DART-EFFECT (Argument -E = 3):
 
 - effect_single 
 - effect_singleinner [overrides: effect_single]
@@ -81,7 +81,7 @@ It is advantageous for the folder to adhere to the naming convention. For exampl
 - effect_outside
 - effect_m1-effect_m20 [overrides: effect_outside]
 
-**AMBIENT (Argument -A > 0.0):**
+### AMBIENT (Argument -A > 0.0):
 
 - ambient_lobby_in
 - ambient_lobby_out
@@ -115,20 +115,20 @@ It is advantageous for the folder to adhere to the naming convention. For exampl
 - ambient_bogey_number
 - ambient_bogey_number_{bogey_number} [overrides: ambient_bogey_number]
 
-**ATC (Around the clock)**
+### ATC (Around the clock)
 
 - atc_target_hit
 - atc_target_missed
 - atc_target_next
 
-**RTW (Round the world)**
+### RTW (Round the world)
 
 - rtw_target_hit_single
 - rtw_target_hit_double
 - rtw_target_hit_triple
 - rtw_target_missed
 
-**CONTROL**
+### CONTROL
 
 - control
 - control_next [overrides: control]
