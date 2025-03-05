@@ -20,7 +20,7 @@ If you rename any of your sound-files while the application is running you need 
 ## Sound is not playing?!
 
 - Check if the filename exists on your drive
-- Check that the filename is a supported [Sound-file-key](#SOUND-FILE-KEYS)
+- Check that the filename is a supported [Sound-file-key](https://github.com/lbormann/darts-caller/wiki/03.-Voice-Packs#sound-file-keys)
 - Sometimes there are sounds that are not playable. In this case you can convert that sound-file with the help of an additional program like (https://www.heise.de/download/product/mp3-quality-modifier-66202) Make sure you configurate 44100HZ, Stereo.
 - Check the console output: in case you do not receive any messages (only 'Receiving live information from ..') -> you should check the given Board-ID (-B) for correctness.
 
