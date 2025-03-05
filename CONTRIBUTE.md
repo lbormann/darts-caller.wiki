@@ -7,7 +7,7 @@
     - **Template file:**
     A UTF8-(with a BOM)-encoded CSV file (*.csv) (filename irrelevant), which is structured as follows:
     Column 1 contains a phrase that a sound file is based on. For example: "The game is over."
-    All other filled columns (separated by semicolon ';') specify [SOUND-FILE-KEYS](#SOUND-FILE-KEYS) that are used by darts-caller.
+    All other filled columns (separated by semicolon ';') specify [SOUND-FILE-KEYS](https://github.com/lbormann/darts-caller/wiki/03.-Voice-Packs#sound-file-keys) that are used by darts-caller.
     For an example have a look at 'en-US-v1.csv' template.
 
     - **Sounds archive:**
