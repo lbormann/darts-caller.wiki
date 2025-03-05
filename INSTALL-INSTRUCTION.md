@@ -28,3 +28,74 @@ Go to download-directory and type:
 Optional for Linux: If you encounter problems local playback:
 
     sudo apt-get install python3-sdl2
+
+### Setup autostart [linux] (optional)
+
+There are endless possibilities to manage an autostart. You find two ways to do it (both using the start-custom.sh to run it by source)
+
+#### Using a cronjob
+
+    crontab -e
+
+At the end of the file add (Replace USER):
+
+    @reboot sleep 30 && cd /home/USER/darts-caller && ./start-custom.sh > /home/USER/darts-caller.log 2>&1
+
+Reboot your system:
+
+    sudo reboot
+
+Check log:
+
+    tail /home/USER/darts-caller.log
+
+
+
+
+
+
+### Using a desktop-start-task (linux with gui only)
+
+if you are facing problems with the crontab-solution try this:
+
+    sudo apt install xterm
+
+One can now manually test whether the whole thing starts with the following command (adjust USER):
+
+    xterm -e "cd /home/USER/darts-caller && ./start-custom.sh"
+
+A terminal-like window should now open with the running program.
+
+To enable autostart, a .desktop file now needs to be created:
+
+    sudo nano ~/.config/autostart/dartscaller.desktop
+
+Insert the following into this file and adjust the USER in the path:
+
+    [Desktop Entry]
+    Type=Application
+    Exec=xterm -e "cd /home/USER/darts-caller && ./start-custom.sh > /home/USER/darts-caller.log 2>&1"
+    Hidden=false
+    NoDisplay=false
+    X-GNOME-Autostart-enabled=true
+    X-GNOME-Autostart-Delay=10
+    Name[de_DE]=Darts-Caller
+    Name=Darts-Caller
+    Comment[de_DE]=Autostart Darts-Caller
+    Comment=Autostart Darts-Caller
+
+Afterwards, save the file (Ctrl + O) and close the file (Ctrl + X).
+
+Now the file permissions need to be set for the file (again, adjust USER!):
+
+    sudo chmod u=rw-,g=rw-,o=r-- ~/.config/autostart/dartscaller.desktop
+    sudo chmod +x ~/.config/autostart/dartscaller.desktop
+    sudo chown USER ~/.config/autostart/dartscaller.desktop
+
+Reboot your system:
+
+    sudo reboot
+
+Check log:
+
+    tail /home/USER/darts-caller.log
