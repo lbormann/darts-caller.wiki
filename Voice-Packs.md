@@ -17,3 +17,127 @@ In addition you can place multiple sounds for a sound-file-key. Therefor you hav
 
 Create or copy a folder in the path you defined for -M (--media_path) containing every sound-file-key you wish to be included. Make sure you follow the [rules of valid SOUND-FILE-KEYS](#SOUND-FILE-KEYS).
 It is advantageous for the folder to adhere to the naming convention. For example: "en-gb-russ-bray-male" (country-region-name-gender).
+
+## SOUND-FILE-KEYS
+
+***EVERY SOUND-FILE NEEDS TO BE .mp3 or .wav***
+
+
+**LOBBY**
+
+- {playername}
+- average
+- 0-180
+- left
+
+**MAIN:**
+
+- hi
+- {playername} (-CCP > 0)
+- bulling_start
+- bulling_end
+- gameon
+- matchon
+- gameshot
+- matchshot
+- matchcancel
+- leg_{x}
+- set_{x}
+- busted
+- 0-180
+- c_2-c_170 (-PCC > 0)
+- you_require (-PCC > 0)
+- yr_2-yr_170 (-PCC > 0) [fallback for 'you_require']
+
+**SINGLE-DART-SCORE (Argument -E = 1):**
+
+- 0-60
+
+**SINGLE-DART-NAME (Argument -E = 2):**
+
+- bull
+- bullseye
+- 1-20
+- s1-s20 [overrides: 1-20]
+- double
+- d1-d20 [overrides: double 1-20]
+- triple
+- t1-t20 [overrides: triple 1-20]
+- outside
+- m1-m20 [overrides: outside]
+
+**SINGLE-DART-EFFECT (Argument -E = 3):**
+
+- effect_single 
+- effect_singleinner [overrides: effect_single]
+- effect_singleouter [overrides: effect_single]
+- effect_bull [overrides: effect_single]
+- effect_s1-effect_s20 [overrides: effect_single, effect_singleinner, effect_singleouter]
+- effect_double
+- effect_bullseye [overrides: effect_double]
+- effect_d1-effect_d20 [overrides: effect_double]
+- effect_triple
+- effect_t1-effect_t20 [overrides: effect_triple]
+- effect_outside
+- effect_m1-effect_m20 [overrides: effect_outside]
+
+**AMBIENT (Argument -A > 0.0):**
+
+- ambient_lobby_in
+- ambient_lobby_out
+- ambient_playerchange
+- ambient_playerchange_{playername} [overrides: ambient_playerchange]
+- ambient_gameon 
+- ambient_gameon_{playername} [overrides: ambient_gameon]
+- ambient_matchon
+- ambient_matchon_{playername} [overrides: ambient_matchon]  
+- ambient_gameshot
+- ambient_gameshot_{playername} [overrides: ambient_gameshot]
+- ambient_setshot
+- ambient_setshot_{playername} [overrides: ambient_setshot] 
+- ambient_matchshot
+- ambient_matchshot_{playername} [overrides: ambient_matchshot]
+- ambient_matchcancel
+- ambient_noscore
+- ambient_1more
+- ambient_50more  
+- ambient_100more 
+- ambient_120more 
+- ambient_150more 
+- ambient_1-ambient_180 [overrides: ambient_Xmore]
+- ambient_{any 3 darts combo, for example "t1s1d1"} [overrides: ambient_1-ambient_180]
+- ambient_group_legendary
+- ambient_group_perfect
+- ambient_group_very_nice
+- ambient_group_good
+- ambient_group_normal
+- ambient_checkout_call_limit
+- ambient_bogey_number
+- ambient_bogey_number_{bogey_number} [overrides: ambient_bogey_number]
+
+**ATC (Around the clock)**
+
+- atc_target_hit
+- atc_target_missed
+- atc_target_next
+
+**RTW (Round the world)**
+
+- rtw_target_hit_single
+- rtw_target_hit_double
+- rtw_target_hit_triple
+- rtw_target_missed
+
+**CONTROL**
+
+- control
+- control_next [overrides: control]
+- control_next_game [overrides: control]
+- control_undo [overrides: control]
+- control_ban_caller [overrides: control]
+- control_change_caller [overrides: control]
+- control_calibrate [overrides: control]
+- control_dart_correction [overrides: control]
+- control_dart_correction_1 [overrides: control, control_dart_correction]
+- control_dart_correction_2 [overrides: control, control_dart_correction]
+- control_dart_correction_3 [overrides: control, control_dart_correction]
